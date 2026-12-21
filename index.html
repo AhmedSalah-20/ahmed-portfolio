@@ -3,13 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Ahmed Amine Salah — Data Science Engineer, Full Stack Developer & ML Enthusiast.">
+  <meta name="description" content="Portfolio of Ahmed Amine Salah — Data Science & AI Engineering student, LLM Engineer intern, looking for a 6-month PFE internship.">
+  <meta name="theme-color" content="#0e131c">
   <meta name="author" content="Ahmed Amine Salah">
+  <script>
+    (function(){try{
+      var t=localStorage.getItem('theme')||'dark';
+      document.documentElement.setAttribute('data-theme',t);
+      var l=localStorage.getItem('lang')||'en';
+      document.documentElement.lang=l;
+      var m=document.querySelector('meta[name="theme-color"]'); if(m) m.content=(t==='light'?'#f4f7fb':'#0e131c');
+    }catch(e){}})();
+  </script>
   <title>Ahmed Amine Salah — Portfolio</title>
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link href="Style.css" rel="stylesheet">
   <!-- Icons -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
   <!-- Bootstrap (grid + carousel only) -->
@@ -17,7 +26,7 @@
   <!-- AOS -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <!-- Custom -->
-  <link href="style.css" rel="stylesheet">
+  <link href="Style.css?v=10" rel="stylesheet">
 </head>
 <body>
 
@@ -39,12 +48,21 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-controls">
+        <button class="ctrl-btn" id="langToggle" type="button" aria-label="Changer de langue / Switch language" title="Français / English">
+          <i class="fas fa-globe"></i><span id="langLabel">FR</span>
+        </button>
+        <button class="ctrl-btn ctrl-icon" id="themeToggle" type="button" aria-label="Toggle light / dark mode" title="Clair / Sombre">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </nav>
 
@@ -54,6 +72,7 @@
     <a href="#experience" class="mobile-link">Experience</a>
     <a href="#education" class="mobile-link">Education</a>
     <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#certifications" class="mobile-link">Certifications</a>
     <a href="#projects" class="mobile-link">Projects</a>
     <a href="#contact" class="mobile-link">Contact</a>
   </div>
@@ -63,12 +82,9 @@
     <div class="container">
       <div class="hero-inner">
         <div class="hero-content" data-aos="fade-up">
-          <p class="hero-eyebrow">Data Science Engineer</p>
+          <p class="hero-eyebrow">Data Science &amp; AI Engineering Student</p>
           <h1 class="hero-name">Ahmed <em>Amine</em><br>Salah</h1>
           <p class="hero-typed-wrap" id="typed-text"></p>
-          <p class="hero-description">
-            Engineering student passionate about data, machine learning, and building full-stack solutions that turn complex problems into elegant products.
-          </p>
           <div class="hero-actions">
             <a href="CV_ahmedaminesalah.pdf" download class="btn-primary-custom">
               <i class="fas fa-download"></i> Download CV
@@ -79,21 +95,25 @@
           </div>
           <div class="hero-stats">
             <div class="stat-item">
-              <div class="stat-number">3<span>+</span></div>
+              <div class="stat-number">5<span>+</span></div>
               <div class="stat-label">Projects</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">2<span>+</span></div>
+              <div class="stat-number">3</div>
               <div class="stat-label">Internships</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number">15<span>+</span></div>
+              <div class="stat-number">4</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">30<span>+</span></div>
               <div class="stat-label">Technologies</div>
             </div>
           </div>
         </div>
         <div class="hero-avatar-wrap" data-aos="fade-left" data-aos-delay="200">
-          <img src="ahmed.jpg" alt="Ahmed Amine Salah" class="hero-avatar">
+          <div class="hero-avatar-frame"><img src="ahmed.jpg" alt="Ahmed Amine Salah" class="hero-avatar"></div>
         </div>
       </div>
     </div>
@@ -108,37 +128,37 @@
       </div>
       <div class="about-grid">
         <div class="about-text" data-aos="fade-right">
-          <p>I'm a <strong>second-year engineering student in Data Science</strong> at Tek-up University, passionate about technology, data analysis, and building products that matter.</p>
-          <p>I have a strong foundation across full-stack development, machine learning, and data engineering — I thrive at the intersection of code and insight.</p>
-          <p>I enjoy designing systems from architecture to UI, and I'm always looking for the next problem worth solving.</p>
+          <p>I'm a <strong>3rd-year engineering student in Data Science &amp; Artificial Intelligence</strong> at Tek-up University, passionate about AI, Data Science and data analysis.</p>
+          <p>Motivated and equipped with solid development and data skills, I thrive at the intersection of code and insight.</p>
+          <p>I'm <strong>actively looking for a 6-month PFE internship</strong>.</p>
         </div>
         <div class="about-highlights" data-aos="fade-left" data-aos-delay="100">
           <div class="highlight-item">
             <div class="highlight-icon"><i class="fas fa-brain"></i></div>
             <div class="highlight-text">
-              <h4>Machine Learning</h4>
-              <p>scikit-learn, Pandas, NumPy, Matplotlib — turning raw data into actionable insight.</p>
+              <h4>Machine & Deep Learning</h4>
+              <p>Turning raw data into actionable insight.</p>
             </div>
           </div>
           <div class="highlight-item">
             <div class="highlight-icon"><i class="fas fa-code"></i></div>
             <div class="highlight-text">
               <h4>Full Stack Development</h4>
-              <p>SpringBoot, Django, Angular, .NET — building robust end-to-end applications.</p>
+              <p>Building robust end-to-end applications.</p>
             </div>
           </div>
           <div class="highlight-item">
             <div class="highlight-icon"><i class="fas fa-database"></i></div>
             <div class="highlight-text">
-              <h4>Data Engineering</h4>
-              <p>MySQL, PostgreSQL, MongoDB, Power BI — designing and visualizing data pipelines.</p>
+              <h4>Data & MLOps</h4>
+              <p>From data to deployment.</p>
             </div>
           </div>
           <div class="highlight-item">
             <div class="highlight-icon"><i class="fas fa-robot"></i></div>
             <div class="highlight-text">
-              <h4>AI Integration</h4>
-              <p>Building AI-powered features using Google Gemini and modern ML frameworks.</p>
+              <h4>LLMs & Generative AI</h4>
+              <p>Building AI-powered assistants.</p>
             </div>
           </div>
         </div>
@@ -156,20 +176,33 @@
       <div class="timeline" data-aos="fade-up" data-aos-delay="100">
 
         <div class="timeline-item">
-          <p class="timeline-meta">Feb 2024 — Jun 2024</p>
+          <p class="timeline-meta">Jun 2026 — Aug 2026</p>
           <div class="timeline-card">
-            <h3>End-of-Studies Project</h3>
-            <p class="company">Ooredoo Tunisia &mdash; Full-time</p>
-            <p>Designed and developed management modules for the Familia offer — a customer-facing product — using SpringBoot for the backend, Angular for the frontend, and MySQL for data persistence. Collaborated with cross-functional teams in an agile environment.</p>
+            <h3>LLM Engineer Intern</h3>
+            <p class="company">Ooredoo Tunisia &mdash; Internship</p>
+            <ul class="timeline-list">
+              <li>Designed a modular, reusable framework for fine-tuning open-source language models (PEFT), covering data processing, training, evaluation and deployment.</li>
+              <li>Integrated experiment tracking, automatic hyperparameter optimization and a benchmarking pipeline, automated with Docker and GitHub Actions, and delivered a ready-to-use template repository.</li>
+              <li>End-to-end validation on a real use case: fine-tuning a voice chatbot in Tunisian Darja, including building the conversational dataset in ChatML format.</li>
+            </ul>
           </div>
         </div>
 
         <div class="timeline-item">
-          <p class="timeline-meta">Aug 2023 — Sep 2023</p>
+          <p class="timeline-meta">Feb 2024 — Jun 2024</p>
           <div class="timeline-card">
-            <h3>Summer Internship</h3>
-            <p class="company">Ooredoo Tunisia &mdash; Internship</p>
-            <p>Explored enterprise technologies and contributed to interface development tasks, gaining exposure to industry-grade software workflows and large-scale system architecture.</p>
+            <h3>End-of-Studies Project (Licence)</h3>
+            <p class="company">Ooredoo Tunisia &mdash; Intern</p>
+            <p>Developed a web application for the management of an offer (Familia), using SpringBoot for the backend, Angular for the frontend, and MySQL for data persistence.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <p class="timeline-meta">Aug 2022 — Sep 2022</p>
+          <div class="timeline-card">
+            <h3>Workers' Internship</h3>
+            <p class="company">Tunisie Telecom &mdash; Internship</p>
+            <p>Installation and maintenance of fiber-optic networks, and technical support.</p>
           </div>
         </div>
 
@@ -187,20 +220,20 @@
       <div class="edu-grid">
 
         <div class="edu-card" data-aos="fade-up">
-          <p class="edu-year">Sep 2024 — Present</p>
-          <h3>Engineering Cycle in Data Science</h3>
+          <p class="edu-year">2024 — 2027</p>
+          <h3>Engineering Degree in Data Science &amp; Artificial Intelligence</h3>
           <p class="institution">Tek-up University</p>
         </div>
 
         <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
-          <p class="edu-year">Sep 2021 — Jun 2024</p>
-          <h3>License in Computer Systems Engineering</h3>
-          <p class="institution">Higher Institute of Applied Sciences and Technologies</p>
+          <p class="edu-year">2021 — 2024</p>
+          <h3>Bachelor's in Computer Systems Engineering: Computer Networks</h3>
+          <p class="institution">ISSAT Gafsa</p>
         </div>
 
         <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
           <p class="edu-year">2021</p>
-          <h3>Baccalaureate in Technical Sciences</span></h3>
+          <h3>Baccalaureate in Technical Sciences</h3>
           <p class="institution">Gafsa Youth City High School</p>
         </div>
 
@@ -227,6 +260,8 @@
             <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
             <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
             <span class="skill-tag"><i class="fab fa-php"></i> PHP</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> NoSQL</span>
             <span class="skill-tag"><i class="fab fa-html5"></i> HTML</span>
             <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS</span>
           </div>
@@ -252,17 +287,28 @@
             <span class="skill-tag"><i class="fas fa-brain"></i> scikit-learn</span>
             <span class="skill-tag"><i class="fas fa-chart-line"></i> Matplotlib</span>
             <span class="skill-tag"><i class="fas fa-chart-area"></i> Seaborn</span>
+            <span class="skill-tag"><i class="fas fa-fire"></i> PyTorch</span>
+            <span class="skill-tag"><i class="fas fa-network-wired"></i> TensorFlow</span>
+            <span class="skill-tag"><i class="fas fa-face-smile"></i> Hugging Face Transformers</span>
+            <span class="skill-tag"><i class="fas fa-sliders"></i> PEFT (LoRA / QLoRA)</span>
+            <span class="skill-tag"><i class="fas fa-link"></i> LangChain</span>
+            <span class="skill-tag"><i class="fas fa-diagram-project"></i> LangGraph</span>
+            <span class="skill-tag"><i class="fas fa-magnifying-glass"></i> RAG</span>
             <span class="skill-tag"><i class="fas fa-robot"></i> Google Gemini AI</span>
           </div>
         </div>
 
         <div data-aos="fade-up" data-aos-delay="300">
-          <p class="skills-category-label">Tools & Platforms</p>
+          <p class="skills-category-label">MLOps, Tools & Platforms</p>
           <div class="skills-grid">
+            <span class="skill-tag"><i class="fab fa-docker"></i> Docker</span>
+            <span class="skill-tag"><i class="fas fa-gears"></i> GitHub Actions (CI/CD)</span>
+            <span class="skill-tag"><i class="fas fa-flask"></i> MLflow</span>
+            <span class="skill-tag"><i class="fas fa-chart-line"></i> Weights &amp; Biases</span>
+            <span class="skill-tag"><i class="fas fa-bullseye"></i> Optuna</span>
             <span class="skill-tag"><i class="fab fa-git"></i> Git</span>
             <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
             <span class="skill-tag"><i class="fab fa-linux"></i> Linux</span>
-            <span class="skill-tag"><i class="fab fa-windows"></i> Windows</span>
           </div>
         </div>
 
@@ -270,8 +316,62 @@
     </div>
   </section>
 
+  <!-- ── Certifications & Languages ─────────── -->
+  <section class="section alt" id="certifications">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-label">Credentials</p>
+        <h2 class="section-title">Certifications &amp; Languages</h2>
+      </div>
+      <div class="edu-grid cert-grid">
+
+        <div class="edu-card cert-card" data-aos="fade-up">
+          <p class="edu-year">July 2026</p>
+          <h3>Certified Associate in Python Programming (PCAP)</h3>
+          <p class="institution">Python Institute</p>
+          <p class="cert-hint"><i class="fas fa-certificate"></i> Click to view certificate</p>
+          <div class="cert-preview"><img src="cert-pcap.jpg" alt="PCAP certificate"></div>
+        </div>
+
+        <div class="edu-card cert-card" data-aos="fade-up" data-aos-delay="100">
+          <p class="edu-year">November 2023</p>
+          <h3>Microsoft Certified: Security, Compliance, and Identity Fundamentals</h3>
+          <p class="institution">Microsoft</p>
+          <p class="cert-hint"><i class="fas fa-certificate"></i> Click to view certificate</p>
+          <div class="cert-preview"><img src="cert-security.jpg" alt="Security, Compliance, and Identity Fundamentals certificate"></div>
+        </div>
+
+        <div class="edu-card cert-card" data-aos="fade-up" data-aos-delay="200">
+          <p class="edu-year">November 2023</p>
+          <h3>Microsoft Certified: Azure Fundamentals</h3>
+          <p class="institution">Microsoft</p>
+          <p class="cert-hint"><i class="fas fa-certificate"></i> Click to view certificate</p>
+          <div class="cert-preview"><img src="cert-azure.jpg" alt="Azure Fundamentals certificate"></div>
+        </div>
+
+        <div class="edu-card cert-card" data-aos="fade-up" data-aos-delay="300">
+          <p class="edu-year">November 2023</p>
+          <h3>Microsoft Certified: Azure AI Fundamentals</h3>
+          <p class="institution">Microsoft</p>
+          <p class="cert-hint"><i class="fas fa-certificate"></i> Click to view certificate</p>
+          <div class="cert-preview"><img src="cert-azure-ai.jpg" alt="Azure AI Fundamentals certificate"></div>
+        </div>
+
+      </div>
+
+      <div data-aos="fade-up" style="margin-top:48px;">
+        <p class="skills-category-label">Languages</p>
+        <div class="skills-grid">
+          <span class="skill-tag"><i class="fas fa-language"></i> Arabic — Native</span>
+          <span class="skill-tag"><i class="fas fa-language"></i> French — Fluent</span>
+          <span class="skill-tag"><i class="fas fa-language"></i> English — Fluent</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ── Projects ───────────────────────────── -->
-  <section class="section alt" id="projects">
+  <section class="section" id="projects">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
         <p class="section-label">Selected Work</p>
@@ -279,8 +379,77 @@
       </div>
       <div class="projects-grid">
 
+        <!-- Project: fine-tuning-framework (LLM Engineer internship) -->
+        <div class="project-card" data-aos="fade-up" id="fineTuningCard">
+          <div class="project-media project-media-contain" id="fineTuningMedia">
+            <div id="fineTuningCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1800" data-bs-wrap="true">
+              <div class="carousel-inner">
+                <div class="carousel-item active"><img src="framework1.jpg" alt="fine-tuning-framework 1"></div>
+                <div class="carousel-item"><img src="framework2.jpg" alt="fine-tuning-framework 2"></div>
+                <div class="carousel-item"><img src="framework3.jpg" alt="fine-tuning-framework 3"></div>
+                <div class="carousel-item"><img src="framework4.jpg" alt="fine-tuning-framework 4"></div>
+                <div class="carousel-item"><img src="framework5.jpg" alt="fine-tuning-framework 5"></div>
+                <div class="carousel-item"><img src="framework6.jpg" alt="fine-tuning-framework 6"></div>
+                <div class="carousel-item"><img src="framework7.jpg" alt="fine-tuning-framework 7"></div>
+                <div class="carousel-item"><img src="framework8.jpg" alt="fine-tuning-framework 8"></div>
+                <div class="carousel-item"><img src="framework9.jpg" alt="fine-tuning-framework 9"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body" id="fineTuningBody">
+            <p class="project-number">01 / PROJECT</p>
+            <h3 class="project-title">fine-tuning-framework</h3>
+            <p class="project-desc">A modular, reusable framework for fine-tuning open-source language models (PEFT), covering data processing, training, evaluation and deployment. It integrates experiment tracking, automatic hyperparameter optimization and a benchmarking pipeline, automated with Docker and GitHub Actions, and is delivered as a ready-to-use template repository. Validated end-to-end on a real use case: fine-tuning a voice chatbot in Tunisian Darja, with the conversational dataset built in ChatML format.</p>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Hugging Face</span>
+              <span class="tech-badge">PEFT</span>
+              <span class="tech-badge">LoRA / QLoRA</span>
+              <span class="tech-badge">MLflow</span>
+              <span class="tech-badge">Weights &amp; Biases</span>
+              <span class="tech-badge">Optuna</span>
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">GitHub Actions</span>
+            </div>
+            <p class="project-hint"><i class="fas fa-images"></i> Click to preview screenshots</p>
+          </div>
+        </div>
+
+        <!-- Project: AI e-commerce assistant -->
+        <div class="project-card" data-aos="fade-up" id="aiAssistantCard">
+          <div class="project-media project-media-contain" id="aiAssistantMedia">
+            <div id="aiAssistantCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1800" data-bs-wrap="true">
+              <div class="carousel-inner">
+                <div class="carousel-item active"><img src="ecommerce1.png" alt="E-commerce AI Assistant 1"></div>
+                <div class="carousel-item"><img src="ecommerce2.png" alt="E-commerce AI Assistant 2"></div>
+                <div class="carousel-item"><img src="ecommerce3.png" alt="E-commerce AI Assistant 3"></div>
+                <div class="carousel-item"><img src="ecommerce4.png" alt="E-commerce AI Assistant 4"></div>
+                <div class="carousel-item"><img src="ecommerce5.png" alt="E-commerce AI Assistant 5"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body" id="aiAssistantBody">
+            <p class="project-number">02 / PROJECT</p>
+            <h3 class="project-title">E-commerce AI Assistant — LLM, RAG &amp; Text-to-SQL</h3>
+            <p class="project-desc">An assistant that answers in natural language from a sales database and policy documents. Orchestrated with LangChain and LangGraph, with MCP tools and secure, read-only SQL query generation. Includes semantic search (RAG) and a comparison of routers — including a fine-tuned DistilBERT — with system evaluation. Exposed through a FastAPI API and a Streamlit web interface.</p>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Gemini</span>
+              <span class="tech-badge">LangChain</span>
+              <span class="tech-badge">LangGraph</span>
+              <span class="tech-badge">MCP</span>
+              <span class="tech-badge">SQLite</span>
+              <span class="tech-badge">scikit-learn</span>
+              <span class="tech-badge">PyTorch</span>
+              <span class="tech-badge">FastAPI</span>
+              <span class="tech-badge">Streamlit</span>
+            </div>
+            <p class="project-hint"><i class="fas fa-images"></i> Click to preview screenshots</p>
+          </div>
+        </div>
+
         <!-- Project 1 -->
-        <div class="project-card" data-aos="fade-up" id="thesisCard">
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100" id="thesisCard">
           <div class="project-media" id="thesisMedia">
             <div id="thesisCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1200" data-bs-wrap="true">
               <div class="carousel-inner">
@@ -293,7 +462,7 @@
             </div>
           </div>
           <div class="project-body" id="thesisBody">
-            <p class="project-number">01 / PROJECT</p>
+            <p class="project-number">03 / PROJECT</p>
             <h3 class="project-title">Thesis Management System</h3>
             <p class="project-desc">Web application for managing thesis submissions featuring a role-based login system, full CRUD operations, and an intuitive admin dashboard.</p>
             <div class="project-tech">
@@ -319,7 +488,7 @@
             </div>
           </div>
           <div class="project-body" id="familiaBody">
-            <p class="project-number">02 / PROJECT</p>
+            <p class="project-number">04 / PROJECT</p>
             <h3 class="project-title">Familia Offer Management System</h3>
             <p class="project-desc">Enterprise management system for the Familia offer at Ooredoo Tunisia — developed as a final-year project with a modern microservice-inspired architecture.</p>
             <div class="project-tech">
@@ -346,7 +515,7 @@
             </div>
           </div>
           <div class="project-body" id="dbaraBody">
-            <p class="project-number">03 / PROJECT</p>
+            <p class="project-number">05 / PROJECT</p>
             <h3 class="project-title">Dbara — Tunisian Cuisine Platform</h3>
             <p class="project-desc">A full-featured social platform celebrating Tunisian cuisine, connecting chefs, nutritionists, and food lovers. Features recipe sharing, AI-powered nutritional analysis, and a Gemini-powered nutrition chatbot.</p>
             <div class="project-tech">
@@ -445,6 +614,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="i18n.js?v=1"></script>
   <script>
     // ── AOS
     AOS.init({ duration: 800, once: true, offset: 60 });
@@ -477,12 +647,6 @@
       });
     });
 
-    // ── Typed.js
-    new Typed('#typed-text', {
-      strings: ['Data Science Engineer', 'Full Stack Developer', 'Machine Learning Enthusiast'],
-      typeSpeed: 55, backSpeed: 35, backDelay: 1800, loop: true
-    });
-
     // ── Back to top
     const btt = document.getElementById('backToTop');
     window.addEventListener('scroll', () => btt.classList.toggle('show', window.scrollY > 400));
@@ -490,6 +654,8 @@
 
     // ── Project cards toggle
     const projectPairs = [
+      { card: 'fineTuningCard', media: 'fineTuningMedia', body: 'fineTuningBody', carousel: 'fineTuningCarousel' },
+      { card: 'aiAssistantCard', media: 'aiAssistantMedia', body: 'aiAssistantBody', carousel: 'aiAssistantCarousel' },
       { card: 'thesisCard',  media: 'thesisMedia',  body: 'thesisBody',  carousel: 'thesisCarousel' },
       { card: 'familiaCard', media: 'familiaMedia', body: 'familiaBody', carousel: 'familiaCarousel' },
       { card: 'dbaraCard',   media: 'dbaraMedia',   body: 'dbaraBody',   carousel: 'dbaraCarousel' },
@@ -510,6 +676,11 @@
           if (carEl) new bootstrap.Carousel(carEl, { ride: 'carousel' });
         }
       });
+    });
+
+    // ── Certificate cards: click to show/hide the certificate image
+    document.querySelectorAll('.cert-card').forEach(card => {
+      card.addEventListener('click', () => card.classList.toggle('open'));
     });
 
     // ── Preloader
